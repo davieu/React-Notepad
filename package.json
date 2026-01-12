@@ -7,7 +7,7 @@
     "bootstrap": "^4.3.1",
     "compression": "^1.7.4",
     "draft-js": "^0.10.5",
-    "express": "^4.16.4",
+    "express": "^4.22.1",
     "moment": "^2.24.0",
     "morgan": "^1.9.1",
     "path": "^0.12.7",
@@ -17,7 +17,7 @@
     "react-dom": "^16.8.6",
     "react-icons": "^3.5.0",
     "react-redux": "^6.0.1",
-    "react-scripts": "2.1.8",
+    "react-scripts": "5.0.1",
     "redux": "^4.0.1",
     "redux-promise": "^0.6.0",
     "uniqid": "^5.0.3"
